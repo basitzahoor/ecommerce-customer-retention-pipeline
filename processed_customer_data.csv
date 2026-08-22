@@ -1,0 +1,90 @@
+CustomerID,CompanyName,Country,TotalOrders,LifetimeValue,LastOrderDate,Recency_Days,Churn_Status,Customer_Segment
+ALFKI,Alfreds Futterkiste,Germany,6,4273.0,1998-04-09,27,Active,Loyal Regular
+ANATR,Ana Trujillo Emparedados y helados,Mexico,4,1402.95,1998-03-04,63,Active,Loyal Regular
+ANTON,Antonio Moreno Taquería,Mexico,7,7023.98,1998-01-28,98,Churned,Low-Value Inactive
+AROUT,Around the Horn,UK,13,13390.65,1998-04-10,26,Active,VIP Champion
+BERGS,Berglunds snabbköp,Sweden,18,24927.58,1998-03-04,63,Active,VIP Champion
+BLAUS,Blauer See Delikatessen,Germany,7,3239.8,1998-04-29,7,Active,Loyal Regular
+BLONP,Blondesddsl père et fils,France,11,18534.08,1998-01-12,114,Churned,At-Risk VIP
+BOLID,Bólido Comidas preparadas,Spain,3,4232.85,1998-03-24,43,Active,Loyal Regular
+BONAP,Bon app',France,17,21963.25,1998-05-06,0,Active,VIP Champion
+BOTTM,Bottom-Dollar Markets,Canada,14,20801.6,1998-04-24,12,Active,VIP Champion
+BSBEV,B's Beverages,UK,10,6089.9,1998-04-14,22,Active,Loyal Regular
+CACTU,Cactus Comidas para llevar,Argentina,6,1814.8,1998-04-28,8,Active,Loyal Regular
+CENTC,Centro comercial Moctezuma,Mexico,1,100.8,1996-07-18,657,Churned,Low-Value Inactive
+CHOPS,Chop-suey Chinese,Switzerland,8,12348.88,1998-04-22,14,Active,VIP Champion
+COMMI,Comércio Mineiro,Brazil,5,3810.75,1998-04-22,14,Active,Loyal Regular
+CONSH,Consolidated Holdings,UK,3,1719.1,1998-01-23,103,Churned,Low-Value Inactive
+DRACD,Drachenblut Delikatessen,Germany,6,3763.21,1998-05-04,2,Active,Loyal Regular
+DUMON,Du monde entier,France,4,1615.9,1998-02-16,79,Active,Loyal Regular
+EASTC,Eastern Connection,UK,8,14761.03,1998-04-28,8,Active,VIP Champion
+ERNSH,Ernst Handel,Austria,30,104874.98,1998-05-05,1,Active,VIP Champion
+FAMIA,Familia Arquibaldo,Brazil,7,4107.55,1997-10-31,187,Churned,Low-Value Inactive
+FOLIG,Folies gourmandes,France,5,11666.9,1997-12-22,135,Churned,At-Risk VIP
+FOLKO,Folk och fä HB,Sweden,19,29567.56,1998-04-27,9,Active,VIP Champion
+FRANK,Frankenversand,Germany,15,26656.56,1998-04-09,27,Active,VIP Champion
+FRANR,France restauration,France,3,3172.16,1998-03-24,43,Active,Loyal Regular
+FRANS,Franchi S.p.A.,Italy,6,1545.7,1998-04-30,6,Active,Loyal Regular
+FURIB,Furia Bacalhau e Frutos do Mar,Portugal,8,6427.42,1998-03-19,48,Active,Loyal Regular
+GALED,Galería del gastrónomo,Spain,5,836.7,1998-03-05,62,Active,Loyal Regular
+GODOS,Godos Cocina Típica,Spain,10,11446.36,1998-04-21,15,Active,VIP Champion
+GOURL,Gourmet Lanchonetes,Brazil,9,8414.14,1998-04-24,12,Active,Loyal Regular
+GREAL,Great Lakes Food Market,USA,11,18507.45,1998-04-30,6,Active,VIP Champion
+GROSR,GROSELLA-Restaurante,Venezuela,2,1488.7,1997-12-18,139,Churned,Low-Value Inactive
+HANAR,Hanari Carnes,Brazil,14,32841.37,1998-04-27,9,Active,VIP Champion
+HILAA,HILARION-Abastos,Venezuela,18,22768.76,1998-04-28,8,Active,VIP Champion
+HUNGC,Hungry Coyote Import Store,USA,5,3063.2,1997-09-08,240,Churned,Low-Value Inactive
+HUNGO,Hungry Owl All-Night Grocers,Ireland,19,49979.9,1998-04-30,6,Active,VIP Champion
+ISLAT,Island Trading,UK,10,6146.3,1998-03-06,61,Active,Loyal Regular
+KOENE,Königlich Essen,Germany,14,30908.38,1998-04-16,20,Active,VIP Champion
+LACOR,La corne d'abondance,France,4,1992.05,1998-03-24,43,Active,Loyal Regular
+LAMAI,La maison d'Asie,France,14,9328.2,1998-04-27,9,Active,Loyal Regular
+LAUGB,Laughing Bacchus Wine Cellars,Canada,3,522.5,1998-01-01,125,Churned,Low-Value Inactive
+LAZYK,Lazy K Kountry Store,USA,2,357.0,1997-05-22,349,Churned,Low-Value Inactive
+LEHMS,Lehmanns Marktstand,Germany,15,19261.41,1998-05-05,1,Active,VIP Champion
+LETSS,Let's Stop N Shop,USA,4,3076.47,1998-02-12,83,Active,Loyal Regular
+LILAS,LILA-Supermercado,Venezuela,14,16076.6,1998-05-05,1,Active,VIP Champion
+LINOD,LINO-Delicateses,Venezuela,12,16476.56,1998-04-21,15,Active,VIP Champion
+LONEP,Lonesome Pine Restaurant,USA,8,4258.6,1998-04-13,23,Active,Loyal Regular
+MAGAA,Magazzini Alimentari Riuniti,Italy,10,7176.22,1998-03-16,51,Active,Loyal Regular
+MAISD,Maison Dewey,Belgium,7,9736.08,1998-04-07,29,Active,Loyal Regular
+MEREP,Mère Paillarde,Canada,13,28872.19,1997-10-30,188,Churned,At-Risk VIP
+MORGK,Morgenstern Gesundkost,Germany,5,5042.2,1998-03-12,55,Active,Loyal Regular
+NORTS,North/South,UK,3,649.0,1998-04-29,7,Active,Loyal Regular
+OCEAN,Océano Atlántico Ltda.,Argentina,5,3460.2,1998-03-30,37,Active,Loyal Regular
+OLDWO,Old World Delicatessen,USA,10,15177.46,1998-04-20,16,Active,VIP Champion
+OTTIK,Ottilies Käseladen,Germany,10,12496.2,1998-04-14,22,Active,VIP Champion
+PERIC,Pericles Comidas clásicas,Mexico,6,4242.2,1998-05-05,1,Active,Loyal Regular
+PICCO,Piccolo und mehr,Austria,10,23128.86,1998-04-27,9,Active,VIP Champion
+PRINI,Princesa Isabel Vinhos,Portugal,5,5044.94,1998-04-08,28,Active,Loyal Regular
+QUEDE,Que Delícia,Brazil,9,6664.81,1998-03-31,36,Active,Loyal Regular
+QUEEN,Queen Cozinha,Brazil,13,25717.5,1998-05-04,2,Active,VIP Champion
+QUICK,QUICK-Stop,Germany,28,110277.3,1998-04-14,22,Active,VIP Champion
+RANCH,Rancho grande,Argentina,5,2844.1,1998-04-13,23,Active,Loyal Regular
+RATTC,Rattlesnake Canyon Grocery,USA,18,51097.8,1998-05-06,0,Active,VIP Champion
+REGGC,Reggiani Caseifici,Italy,12,7048.24,1998-04-30,6,Active,Loyal Regular
+RICAR,Ricardo Adocicados,Brazil,11,12450.8,1998-04-29,7,Active,VIP Champion
+RICSU,Richter Supermarkt,Switzerland,10,19343.78,1998-05-06,0,Active,VIP Champion
+ROMEY,Romero y tomillo,Spain,5,1467.29,1998-04-09,27,Active,Loyal Regular
+SANTG,Santé Gourmet,Norway,6,5735.15,1998-04-10,26,Active,Loyal Regular
+SAVEA,Save-a-lot Markets,USA,31,104361.95,1998-05-01,5,Active,VIP Champion
+SEVES,Seven Seas Imports,UK,9,16215.32,1998-02-04,91,Churned,At-Risk VIP
+SIMOB,Simons bistro,Denmark,7,16817.1,1998-05-06,0,Active,VIP Champion
+SPECD,Spécialités du monde,France,4,2423.35,1998-04-22,14,Active,Loyal Regular
+SPLIR,Split Rail Beer & Ale,USA,9,11441.63,1998-03-25,42,Active,VIP Champion
+SUPRD,Suprêmes délices,Belgium,12,24088.78,1998-04-21,15,Active,VIP Champion
+THEBI,The Big Cheese,USA,4,3361.0,1998-04-01,35,Active,Loyal Regular
+THECR,The Cracker Box,USA,3,1947.24,1998-04-06,30,Active,Loyal Regular
+TOMSP,Toms Spezialitäten,Germany,6,4778.14,1998-03-23,44,Active,Loyal Regular
+TORTU,Tortuga Restaurante,Mexico,10,10812.15,1998-05-04,2,Active,VIP Champion
+TRADH,Tradição Hipermercados,Brazil,6,6850.66,1998-01-19,107,Churned,Low-Value Inactive
+TRAIH,Trail's Head Gourmet Provisioners,USA,3,1571.2,1998-01-08,118,Churned,Low-Value Inactive
+VAFFE,Vaffeljernet,Denmark,11,15843.92,1998-04-02,34,Active,VIP Champion
+VICTE,Victuailles en stock,France,10,9182.43,1998-01-23,103,Churned,Low-Value Inactive
+VINET,Vins et alcools Chevalier,France,5,1480.0,1997-11-12,175,Churned,Low-Value Inactive
+WANDK,Die Wandernde Kuh,Germany,10,9588.42,1998-04-23,13,Active,Loyal Regular
+WARTH,Wartian Herkku,Finland,15,15648.7,1998-04-15,21,Active,VIP Champion
+WELLI,Wellington Importadora,Brazil,9,6068.2,1998-03-09,58,Active,Loyal Regular
+WHITC,White Clover Markets,USA,14,27363.6,1998-05-01,5,Active,VIP Champion
+WILMK,Wilman Kala,Finland,7,3161.35,1998-04-07,29,Active,Loyal Regular
+WOLZA,Wolski  Zajazd,Poland,7,3531.95,1998-04-23,13,Active,Loyal Regular
