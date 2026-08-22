@@ -1,10 +1,5 @@
 Hi, This is Basit Zahoor
 ------------------------------------------
-# denotes a main heading (<h1>)
-## denotes a section heading (<h2>)
-* creates bullet points
-```bash blocks wrap terminal commands
-
 -------------------------------------------
 # 📊 E-Commerce & Customer Retention Data Pipeline
 
