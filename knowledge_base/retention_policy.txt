@@ -1,0 +1,16 @@
+STANDARD OPERATING PROCEDURE: CUSTOMER RETENTION & AT-RISK ACCOUNTS
+
+1. VIP & AT-RISK VIP PROTOCOL
+- Any customer with a Lifetime Value (LTV) exceeding $5,000 is automatically classified as a VIP Account.
+- If a VIP account reaches 60+ days of inactivity (Recency_Days > 60), their status shifts to "At-Risk VIP."
+- Action Required:
+  1. Priority Outreach: The assigned Account Manager must initiate direct outreach within 24 business hours via phone or personalized email.
+  2. Retention Incentive: Account Managers are authorized to offer up to a 20% discount on contract renewal or provide 2 free additional license seats for 3 months to prevent churn.
+  3. Executive Review: Schedule a mandatory 15-minute internal sync with the Head of Customer Success if the account remains inactive after 75 days.
+
+2. STANDARD AT-RISK ACCOUNTS (LTV < $5,000)
+- Accounts inactive for 45+ days receive an automated re-engagement email sequence (3 touchpoints over 14 days).
+- If no response is recorded after 14 days, offer a standard 10% promotional credit toward their next purchase or upgrade.
+
+3. ESCALATION & CHURN CLASSIFICATION
+- An account is officially marked as "Churned" after 120 consecutive days of inactivity with no open support tickets or active engagements.

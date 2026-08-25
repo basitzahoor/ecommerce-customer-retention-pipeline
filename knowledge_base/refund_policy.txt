@@ -1,0 +1,11 @@
+CORPORATE REFUND AND CANCELLATION POLICY
+
+1. ELIGIBILITY FOR REFUNDS
+- Standard Subscriptions: Customers are eligible for a 100% full refund within 14 calendar days of initial sign-up or renewal if software usage is below 5 total sessions.
+- Annual Enterprise Contracts: Cancellations must be submitted in writing at least 30 days prior to the auto-renewal date. Pro-rated refunds are granted only if service uptime drops below 99.5% in a given quarter.
+
+2. AT-RISK ACCOUNT SPECIAL EXCEPTIONS
+- At-Risk VIP customers seeking cancellation due to technical dissatisfaction can be offered a 30-day billing pause or a one-time 50% credit toward their next billing cycle in lieu of immediate cancellation.
+
+3. NON-REFUNDABLE ITEMS
+- Custom onboarding packages, setup fees, and dedicated API integration services are strictly non-refundable once implementation work has commenced.
